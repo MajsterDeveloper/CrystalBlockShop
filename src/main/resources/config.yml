@@ -1,0 +1,311 @@
+shop:
+  title: "&b&lSklep"
+
+  static-buttons:
+    time-shop:
+      enabled: true
+      row: 1
+      col: 1
+      name: "&e&lSklep za czas"
+      icon: CLOCK
+      lore:
+        - "&7Kupujesz za walutę czasu."
+        - "&8Im dłużej grasz, tym więcej masz."
+        - ""
+        - "&cMechanika wkrótce."
+
+    reset-points:
+      enabled: true
+      row: 1
+      col: 9
+      name: "&6&lPunkty resetu"
+      icon: NETHER_STAR
+      lore:
+        - "&7Tu będą punkty resetu."
+        - "&8(na razie puste)"
+        - ""
+        - "&cMechanika wkrótce."
+
+  categories:
+    dekoracje:
+      row: 2
+      col: 2
+      name: "&dDekoracje"
+      icon: FLOWER_POT
+      lore:
+        - "&7Buduj klimat i styl."
+        - "&8Ozdoby, meble, detale."
+      items:
+        lantern:
+          row: 2
+          col: 2
+          material: LANTERN
+          amount: 4
+          name: "&eLatarnie x4"
+          lore:
+            - "&7Kliknij LPM aby kupić."
+            - "&7Kliknij PPM aby sprzedać."
+          buy: 120
+          sell: 60
+        flower_pot:
+          row: 2
+          col: 3
+          material: FLOWER_POT
+          amount: 1
+          name: "&dDoniczka"
+          buy: 80
+          sell: 40
+
+    uzbrojenie:
+      row: 2
+      col: 3
+      name: "&cUzbrojenie"
+      icon: IRON_SWORD
+      lore:
+        - "&7Broń, zbroje i dodatki."
+        - "&8Na PVE i PVP."
+      items:
+        arrows:
+          row: 2
+          col: 2
+          material: ARROW
+          amount: 32
+          name: "&fStrzały x32"
+          buy: 90
+          sell: 45
+        shield:
+          row: 2
+          col: 3
+          material: SHIELD
+          amount: 1
+          name: "&6Tarcza"
+          buy: 250
+          sell: 125
+
+    surowce:
+      row: 2
+      col: 4
+      name: "&fSurowce"
+      icon: IRON_INGOT
+      lore:
+        - "&7Podstawowe materiały."
+        - "&8Rudy, ingoty, kamień."
+      items:
+        iron:
+          row: 2
+          col: 2
+          material: IRON_INGOT
+          amount: 16
+          name: "&fŻelazo x16"
+          buy: 320
+          sell: 160
+        coal:
+          row: 2
+          col: 3
+          material: COAL
+          amount: 32
+          name: "&8Węgiel x32"
+          buy: 220
+          sell: 110
+
+    drewno:
+      row: 2
+      col: 5
+      name: "&6Drewno"
+      icon: OAK_LOG
+      lore:
+        - "&7Wszystko co drewniane."
+        - "&8Kłody, deski, patyki."
+      items:
+        oak_log:
+          row: 2
+          col: 2
+          material: OAK_LOG
+          amount: 32
+          name: "&6Dąb x32"
+          buy: 160
+          sell: 80
+        planks:
+          row: 2
+          col: 3
+          material: OAK_PLANKS
+          amount: 64
+          name: "&6Deski x64"
+          buy: 180
+          sell: 90
+
+    budowlane:
+      row: 2
+      col: 6
+      name: "&eBudowlane"
+      icon: BRICKS
+      lore:
+        - "&7Bloki do budowy."
+        - "&8Cegły, schody, płyty."
+      items:
+        bricks:
+          row: 2
+          col: 2
+          material: BRICKS
+          amount: 32
+          name: "&cCegły x32"
+          buy: 240
+          sell: 120
+        glass:
+          row: 2
+          col: 3
+          material: GLASS
+          amount: 32
+          name: "&fSzkło x32"
+          buy: 200
+          sell: 100
+
+    barwniki:
+      row: 2
+      col: 7
+      name: "&bBarwniki"
+      icon: LIME_DYE
+      lore:
+        - "&7Kolory i farby."
+        - "&8Barwniki, pigmenty."
+      items:
+        lime_dye:
+          row: 2
+          col: 2
+          material: LIME_DYE
+          amount: 16
+          name: "&aLime Dye x16"
+          buy: 140
+          sell: 70
+        black_dye:
+          row: 2
+          col: 3
+          material: BLACK_DYE
+          amount: 16
+          name: "&8Black Dye x16"
+          buy: 140
+          sell: 70
+
+    farmy:
+      row: 2
+      col: 8
+      name: "&aFarmy"
+      icon: WHEAT
+      lore:
+        - "&7Uprawy i nasiona."
+        - "&8Rolnictwo i plony."
+      items:
+        wheat:
+          row: 2
+          col: 2
+          material: WHEAT
+          amount: 32
+          name: "&ePszenica x32"
+          buy: 120
+          sell: 60
+        carrots:
+          row: 2
+          col: 3
+          material: CARROT
+          amount: 32
+          name: "&6Marchew x32"
+          buy: 120
+          sell: 60
+
+    moby:
+      row: 3
+      col: 2
+      name: "&2Moby"
+      icon: ROTTEN_FLESH
+      lore:
+        - "&7Drop z mobów."
+        - "&8Kości, proch, łupy."
+      items:
+        bones:
+          row: 2
+          col: 2
+          material: BONE
+          amount: 32
+          name: "&fKości x32"
+          buy: 160
+          sell: 80
+        gunpowder:
+          row: 2
+          col: 3
+          material: GUNPOWDER
+          amount: 32
+          name: "&7Proch x32"
+          buy: 200
+          sell: 100
+
+    mechanizmy:
+      row: 3
+      col: 3
+      name: "&6Mechanizmy"
+      icon: REDSTONE
+      lore:
+        - "&7Redstone i automatyzacja."
+        - "&8Tłoki, comparatory."
+      items:
+        redstone:
+          row: 2
+          col: 2
+          material: REDSTONE
+          amount: 64
+          name: "&cRedstone x64"
+          buy: 260
+          sell: 130
+        piston:
+          row: 2
+          col: 3
+          material: PISTON
+          amount: 8
+          name: "&7Tłok x8"
+          buy: 240
+          sell: 120
+
+    kolorowe_bloki:
+      row: 3
+      col: 4
+      name: "&dKolorowe bloki"
+      icon: PINK_WOOL
+      lore:
+        - "&7Wszystko co kolorowe."
+        - "&8Wełna, beton, szkło."
+      items:
+        pink_wool:
+          row: 2
+          col: 2
+          material: PINK_WOOL
+          amount: 32
+          name: "&dRóżowa wełna x32"
+          buy: 140
+          sell: 70
+        blue_concrete:
+          row: 2
+          col: 3
+          material: BLUE_CONCRETE
+          amount: 32
+          name: "&9Niebieski beton x32"
+          buy: 220
+          sell: 110
+
+    spawnery:
+      row: 4
+      col: 5
+      name: "&5&lSpawnery"
+      icon: SPAWNER
+      lore:
+        - "&7Najmocniejsze rzeczy."
+        - "&cUwaga: drogie!"
+      items:
+        spawner_placeholder:
+          row: 3
+          col: 5
+          material: SPAWNER
+          amount: 1
+          name: "&5Spawner (placeholder)"
+          lore:
+            - "&cMechanika spawnerów wkrótce."
+          buy: 50000
+          sell: 0

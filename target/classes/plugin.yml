@@ -1,0 +1,14 @@
+name: CrystalBlockShop
+main: world.bentobox.crystalblockshop.CrystalBlockShopPlugin
+version: 1.0.0-LOCAL
+api-version: "1.21"
+depend: [BentoBox]
+
+commands:
+  sklep:
+    description: Otwiera sklep
+    permission: crystalblockshop.sklep
+
+permissions:
+  crystalblockshop.sklep:
+    default: true
